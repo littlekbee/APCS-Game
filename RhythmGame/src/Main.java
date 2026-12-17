@@ -1,0 +1,29 @@
+import javafx.application.Application;
+import javafx.scene.control.Label;
+import javafx.scene.layout.VBox;
+import javafx.scene.layout.HBox;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
+import javafx.scene.text.Font; 
+import javafx.geometry.Pos; 
+import javafx.scene.control.Button;
+import javafx.scene.control.TextField;
+
+
+public class Main extends Application {
+
+	public static void main(String[] args) {
+		launch();
+
+	}
+	
+	@Override
+    public void start(Stage stage) {
+        VBox screen = new VBox(10); 
+        Label title = new Label("SHUT THE BOX");
+        Scene scene = new Scene(screen, 240, 240);
+        screen.getChildren().add(title);
+        stage.setScene(scene);
+        stage.show();
+	}
+}
