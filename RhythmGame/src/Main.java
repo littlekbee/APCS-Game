@@ -35,7 +35,6 @@ public class Main extends Application {
         	arrowList[i] = new Arrow(arrows[i], beats[i]);
         }
         
-        
         screen.getChildren().add(title);
         stage.setScene(scene);
         stage.show();  
