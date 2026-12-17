@@ -9,6 +9,7 @@ import javafx.geometry.Pos;
 import javafx.scene.control.Button;
 import javafx.scene.control.TextField;
 import javafx.animation.AnimationTimer;
+import java.util.Arrays; 
 
 
 public class Main extends Application {
@@ -22,18 +23,17 @@ public class Main extends Application {
 	@Override
     public void start(Stage stage) {
         VBox screen = new VBox(10); 
-        Label title = new Label("SHUT THE BOX");
+        Label title = new Label("");
         
         Scene scene = new Scene(screen, 240, 240);
         
-        long[] beats = {};
+        double[] beats = {};
+        String[] arrows = {};
+        Arrow[] arrowList = new Arrow[beats.length]; 
         
-        
-        
-        
-        
-        
-        
+        for (int i = 0; i < beats.length; i++) {
+        	arrowList[i] = new Arrow(arrows[i], beats[i]);
+        }
         
         
         screen.getChildren().add(title);
