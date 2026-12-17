@@ -8,23 +8,36 @@ import javafx.scene.text.Font;
 import javafx.geometry.Pos; 
 import javafx.scene.control.Button;
 import javafx.scene.control.TextField;
+import javafx.animation.AnimationTimer;
 
 
 public class Main extends Application {
 
 	public static void main(String[] args) {
 		launch();
-
+		
 	}
+	
 	
 	@Override
     public void start(Stage stage) {
         VBox screen = new VBox(10); 
         Label title = new Label("SHUT THE BOX");
+        
         Scene scene = new Scene(screen, 240, 240);
+        
+        long[] beats = {};
+        
+        
+        
+        
+        
+        
+        
+        
+        
         screen.getChildren().add(title);
         stage.setScene(scene);
         stage.show();  
-        // hello kjhkjhkj
 	}
 }
