@@ -24,6 +24,7 @@ public class Main extends Application {
         Scene scene = new Scene(screen, 240, 240);
         screen.getChildren().add(title);
         stage.setScene(scene);
-        stage.show();
+        stage.show();  
+        // hello
 	}
 }
